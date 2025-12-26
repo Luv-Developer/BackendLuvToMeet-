@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToMeet - Video Calling Conference App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/home.css">
+</head>
+<body>
+    <!-- Floating video elements -->
+    <div class="call-element video-bubble" style="width: 120px; height: 120px; top: 5%; left: 5%;"></div>
+    <div class="call-element video-window" style="width: 180px; height: 120px; top: 70%; left: 3%;"></div>
+    <div class="call-element call-control" style="width: 70px; height: 70px; top: 15%; right: 10%;"><i class="fas fa-microphone"></i></div>
+    <div class="call-element video-bubble" style="width: 90px; height: 90px; top: 75%; right: 8%;"></div>
+    <div class="call-element video-window" style="width: 150px; height: 100px; top: 20%; left: 50%;"></div>
+    <div class="call-element call-control" style="width: 60px; height: 60px; bottom: 10%; left: 50%;"><i class="fas fa-video"></i></div>
+
+    <!-- Connection indicator -->
+    <div class="connection-indicator">
+        <div class="indicator-dot"></div>
+        <span>Live • 24/7 Support</span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-video"></i>
+            <h1>Luv<span>To</span>Meet</h1>
+        </div>
+        
+        <div class="tagline">
+            <p>Connecting people through crystal clear video calls</p>
+        </div>
+    </header>
+
+    <!-- Main container -->
+    <div class="container">
+        <!-- Hero section -->
+        <div class="hero">
+            <h2>Experience Seamless Video Conferencing</h2>
+            <p>
+                Welcome to <span class="highlight">LuvToMeet</span>, the ultimate video calling conference platform designed for 
+                <span class="highlight">clarity</span>, <span class="highlight">security</span>, and <span class="highlight">ease of use</span>. 
+                Connect with colleagues, friends, and family in high-definition video calls with up to 50 participants.
+            </p>
+            <p>
+                Whether it's for business meetings, online classes, or virtual gatherings, 
+                LuvToMeet provides all the tools you need for effective communication.
+            </p>
+            
+            <!-- Features -->
+            <div class="features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-title">End-to-End Encryption</div>
+                    <div class="feature-desc">Your conversations are secure with military-grade encryption.</div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="feature-title">Up to 50 Participants</div>
+                    <div class="feature-desc">Host large meetings with crystal clear audio and video.</div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="feature-title">Screen Sharing</div>
+                    <div class="feature-desc">Share your screen for presentations and collaborations.</div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-record-vinyl"></i>
+                    </div>
+                    <div class="feature-title">Recording</div>
+                    <div class="feature-desc">Record your meetings for future reference.</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action panel -->
+        <div class="action-panel">
+            <div class="panel-title">
+                <i class="fas fa-rocket"></i>
+                <h3>Get Started</h3>
+                <p>Choose an action to begin your LuvToMeet experience</p>
+            </div>
+            
+            <div class="buttons-grid">
+                <button class="action-btn login-btn" id="loginBtn">
+                    <a href = "/login">
+                    <i class="fas fa-sign-in-alt"></i> Login to Account
+                    </a>
+                </button>
+                
+                <button class="action-btn register-btn" id="registerBtn">
+                    <a href = "/register">
+                    <i class="fas fa-user-plus"></i> Create New Account
+                    </a>
+                </button>
+                
+                <button class="action-btn profile-btn" id="profileBtn">
+                    <a href = "/profile">
+                    <i class="fas fa-user-circle"></i> Your Profile
+                    </a>
+                </button>
+                
+                <button class="action-btn create-room-btn" id="createRoomBtn">
+                    <a href = "#">
+                    <i class="fas fa-plus-circle"></i> Create New Room
+                    </a>
+                </button>
+                
+                <button class="action-btn enter-room-btn" id="enterRoomBtn">
+                    <a href = "#">
+                    <i class="fas fa-door-open"></i> Enter Existing Room
+                    </a>
+                </button>
+            </div>
+            
+            <!-- Stats -->
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="usersOnline">12,584</div>
+                    <div class="stat-label">Users Online</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-value" id="callsToday">3,247</div>
+                    <div class="stat-label">Calls Today</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-value" id="totalUsers">89,432</div>
+                    <div class="stat-label">Total Users</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 LuvToMeet. All rights reserved.</p>
+        <p>Designed for seamless video communication across the globe.</p>
+    </footer>
+
+    <script src = "/javascripts/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToMeet - Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/login.css">
+</head>
+<body>
+    <!-- Floating video call UI elements -->
+    <div class="call-ui video-bubble" style="width: 120px; height: 120px; top: 8%; left: 7%;"></div>
+    <div class="call-ui video-window" style="width: 180px; height: 120px; top: 70%; left: 5%;"></div>
+    <div class="call-ui video-control" style="width: 70px; height: 70px; top: 15%; right: 10%; background: rgba(255, 107, 107, 0.3);"><i class="fas fa-phone-slash"></i></div>
+    <div class="call-ui video-bubble" style="width: 90px; height: 90px; top: 75%; right: 8%;"></div>
+    <div class="call-ui video-window" style="width: 150px; height: 100px; top: 20%; left: 50%;"></div>
+    <div class="call-ui video-control" style="width: 60px; height: 60px; bottom: 10%; left: 50%; background: rgba(0, 184, 148, 0.3);"><i class="fas fa-video"></i></div>
+
+    <!-- Main container -->
+    <div class="container">
+        <!-- Connection indicator -->
+        <div class="connection-indicator">
+            <div class="indicator-dot"></div>
+            <span>Secure Connection</span>
+        </div>
+        
+        <!-- Logo and header -->
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-video"></i>
+            </div>
+            <h1>Luv<span>To</span>Meet</h1>
+        </div>
+        
+        <p class="tagline">Reconnect with crystal clear video calls. Secure login to your account.</p>
+        <form action = "/login" method = "post" id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-container">
+                    <i class="fas fa-envelope"></i>
+                    <input name = "email" type="email" id="email" class="input-field" placeholder="Enter your email" required>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-container">
+                    <i class="fas fa-lock"></i>
+                    <input name = "password" type="password" id="password" class="input-field" placeholder="Enter your password" required>
+                    <button type="button" class="password-toggle" id="togglePassword">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="form-options">
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                <a href="/forgot" class="forgot-password">Forgot password?</a>
+            </div>
+            
+            <button type="submit" class="login-btn">
+                <i class="fas fa-sign-in-alt"></i> Sign In
+            </button>
+        </form>
+        
+        <div class="footer-links">
+            <p>New to LuvToMeet? <a href="/register" id="registerLink">Create an account</a></p>
+        </div>
+    </div>
+    <script src = "/javascripts/login.js"></script>
+</body>
+</html>

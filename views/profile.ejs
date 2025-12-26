@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuvToMeet - Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel = "stylesheet" type = "text/css" href = "/stylesheets/profile.css">
+</head>
+<body>
+    <div class="call-element video-bubble" style="width: 120px; height: 120px; top: 5%; left: 5%;"></div>
+    <div class="call-element video-window" style="width: 180px; height: 120px; top: 70%; left: 3%;"></div>
+    <div class="call-element video-bubble" style="width: 90px; height: 90px; top: 15%; right: 8%;"></div>
+    <div class="call-element video-window" style="width: 150px; height: 100px; top: 75%; right: 5%;"></div>
+    <div class="call-element video-bubble" style="width: 70px; height: 70px; top: 50%; left: 15%;"></div>
+    <div class="call-element video-bubble" style="width: 100px; height: 100px; top: 20%; left: 80%;"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-video"></i>
+            <h1>Luv<span>To</span>Meet</h1>
+        </div>
+    </header>
+
+    <!-- Main container -->
+    <div class="container">
+        <!-- Profile card -->
+        <div class="profile-card">
+            <!-- Cartoon Profile image -->
+            <div class="profile-image">
+                <div class="cartoon-avatar" id="cartoonAvatar">
+                    <div class="face">
+                        <div class="hair"></div>
+                        <div class="glasses">
+                            <div class="glasses-lens"></div>
+                            <div class="glasses-lens"></div>
+                        </div>
+                        <div class="eyes">
+                            <div class="eye"></div>
+                            <div class="eye"></div>
+                        </div>
+                        <div class="mouth"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Avatar selection options -->
+            <div class="avatar-options">
+                <div class="avatar-option active" style="background: linear-gradient(45deg, #a29bfe, #74b9ff);" data-avatar="1">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="avatar-option" style="background: linear-gradient(45deg, #ff7675, #e17055);" data-avatar="2">
+                    <i class="fas fa-user-ninja"></i>
+                </div>
+                <div class="avatar-option" style="background: linear-gradient(45deg, #00cec9, #00b894);" data-avatar="3">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+                <div class="avatar-option" style="background: linear-gradient(45deg, #fdcb6e, #e17055);" data-avatar="4">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+            </div>
+            
+            <!-- Welcome heading -->
+            <div class="welcome-heading">
+                <h2>Welcome, <span id="usernameDisplay"><%= username  %></span>!</h2>
+                <p>Your LuvToMeet profile and activity dashboard</p>
+            </div>
+            
+            <!-- User details -->
+            <div class="user-details">
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Username</h3>
+                        <p id="usernameDetail">@<%= username  %></p>
+                    </div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Email Address</h3>
+                        <p id="emailDetail"><%= email  %></p>
+                    </div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Date of Joining</h3>
+                        <p id="joinDate"><%= date %></p>
+                    </div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-id-badge"></i>
+                    </div>
+                    <div class="detail-content">
+                        <h3>Member Status</h3>
+                        <p id="memberStatus">Premium Member</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Rating section -->
+            <div class="rating-section">
+                <div class="rating-header">
+                    <i class="fas fa-star"></i>
+                    <h3>User Rating</h3>
+                </div>
+                
+                <div class="rating-display">
+                    <div class="stars" id="starRating">
+                        <i class="fas fa-star filled" data-value="1"></i>
+                        <i class="fas fa-star filled" data-value="2"></i>
+                        <i class="fas fa-star filled" data-value="3"></i>
+                        <i class="fas fa-star filled" data-value="4"></i>
+                        <i class="fas fa-star-half-alt filled" data-value="5"></i>
+                    </div>
+                    <div class="rating-value" id="ratingValue">4.7</div>
+                </div>
+                
+                <p class="rating-text">Based on 128 video call interactions</p>
+            </div>
+        </div>
+        
+        <!-- Stats card -->
+        <div class="stats-card">
+            <div class="stats-header">
+                <i class="fas fa-chart-line"></i>
+                <h3>Your Activity Stats</h3>
+            </div>
+            
+            <div class="stats-items">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="stat-value" id="totalCalls">247</div>
+                    <div class="stat-label">Total Calls</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-value" id="totalHours">89</div>
+                    <div class="stat-label">Call Hours</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-value" id="contacts">42</div>
+                    <div class="stat-label">Contacts</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-value" id="streak">14</div>
+                    <div class="stat-label">Day Streak</div>
+                </div>
+            </div>
+            
+            <!-- Action buttons -->
+            <div class="action-buttons">
+                <button class="action-btn create-room-btn" id="createRoomBtn">
+                    <a href = "#">
+                    <i class="fas fa-plus-circle"></i> Create New Room
+                    </a>
+                </button>
+                
+                <button class="action-btn enter-room-btn" id="enterRoomBtn">
+                    <a href = "#">
+                    <i class="fas fa-door-open"></i> Enter Existing Room
+                    </a>
+                </button>
+                <button class="action-btn logout-btn" id="logoutBtn">
+                    <a href = "/logout">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                    </a>
+                </button>
+                <button class="action-btn home-btn" id="homeBtn">
+                    <a href = "/">
+                    <i class="fas fa-home"></i> Go to Home
+                    </a>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src = "/javascripts/profile.js"></script>
+</body>
+</html>
